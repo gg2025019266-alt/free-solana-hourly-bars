@@ -1,5 +1,9 @@
 # Free Solana Hourly Bars Sprint entry
 
+[![make.fun](https://make.fun/badge/u-tidy-panda-57-1115-free-solana-e325f39e.svg)](https://make.fun/bounty/u-tidy-panda-57-1115-free-solana-e325f39e)
+[![rank](https://make.fun/badge/u-tidy-panda-57-1115-free-solana-e325f39e/gg2025019266-alt/free-solana-hourly-bars/rank.svg)](https://make.fun/bounty/u-tidy-panda-57-1115-free-solana-e325f39e)
+[![reward](https://make.fun/badge/u-tidy-panda-57-1115-free-solana-e325f39e/gg2025019266-alt/free-solana-hourly-bars/reward.svg)](https://make.fun/bounty/u-tidy-panda-57-1115-free-solana-e325f39e)
+
 Deterministic hourly trading bot for make.fun's `solana-bars-1h` replay harness
 (bounty `u-tidy-panda-57-1115-free-solana-e325f39e`, free entry).
 
